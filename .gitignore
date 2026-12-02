@@ -1,0 +1,12 @@
+# Dossier de build Maven
+target/
+# Fichiers locaux contenant des secrets (jamais versionnés)
+.env
+.env.local
+*.local
+# Fichiers d'IDE
+.idea/
+*.iml
+.vscode/
+# Fichiers système
+.DS_Store
